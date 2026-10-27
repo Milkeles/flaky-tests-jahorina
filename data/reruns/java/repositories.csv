@@ -1,0 +1,99 @@
+repository,commit,java,module,install,reason,install_seconds
+oryxproject/oryx,a01929fd9e55e822851b78f399e2f99024a3358a,8,app/oryx-app-mllib,installed,,194
+oryxproject/oryx,74921d9fce0e695ad2f093b11f299f5caf997a31,8,app/oryx-app,installed,,215
+apache/struts,13d9053050c9e4fb2ef049db6a37d3f6eebf48fa,8,plugins/portlet,not runnable,build failed,5
+hwang-pku/ormlite-core,d78ff6518298c06567028414e00479c4e3082d3b,8,.,installed,,42
+ctco/cukes,b483e1a8f261b80a66291a42fc455256b0b5059c,8,cukes-http,installed,,30
+nationalsecurityagency/timely,39bea1da8d91dfa0f1db5f1fe98d21c4d15859ca,8,server,not runnable,build failed,65
+undertow-io/undertow,d0efffad5d2034bb07525cac9b299dac72c3045d,8,websockets-jsr,installed,,82
+opensearch-project/anomaly-detection,ddda431298e44a7c98d2eeb13a039d5f543b752d,,.,not runnable,Gradle build,0
+nutzam/nutz,994fa8583ffa8b3f59bce61a062cdeea1668dfa2,8,.,installed,,34
+stanfordnlp/corenlp,c8909a9ef8fe22e1833dc36ac3a1ab7cc8d1ee1a,8,.,not runnable,build failed,45
+microsoft/botbuilder-java,eb84c9e1942369cc3e5c663150cb166dd7ce2252,8,libraries/bot-connector,installed,,80
+liquibase/liquibase,e110a84f44139fc64bf848c28c4cd4271389755a,8,liquibase-core,installed,,94
+wikidata/wikidata-toolkit,20de6f7f12319f54eb962ff6e8357b3f5695d54d,8,wdtk-util,installed,,35
+wildpetscience/triton,4cee5b5fb5917f4402033877dbe1d3d555f61021,,.,not runnable,Gradle build,0
+spotify/docker-client,e926f6bfd195708756d5cb729ba621a0336beb4c,8,.,installed,,92
+killbill/killbill,904543785f578bd4b4d0528c9ecd4e01fcbe0c41,8,beatrix,not runnable,build failed,144
+amzn/amazon-instant-access-sdk-java,3aae2253569751eaa4c419300cf9915f03a42bf1,8,.,installed,,30
+elastic/elasticsearch,7eaf6b99e6da93f584c2b0a402a566c0b701c92b,,.,not runnable,Gradle build,0
+opensearch-project/opensearch,d1510828320d15f84300f6c746ec3577e8ecfd83,,.,not runnable,Gradle build,0
+skiptests/astraea,afb8d1e4e33d2e472449ebbe65bd89e20310f3b9,,.,not runnable,Gradle build,0
+malawski/cloudworkflowsimulator,3a402dc425d80c5f34cada20a521972bd7b46182,,.,not runnable,no Maven or Gradle build,0
+ericsson/ecchronos,5d58b0e4c922822c9df3d893fff2246d5784b11f,8,core,installed,,89
+graylog2/graylog2-server,4fa032b235180139c637cfabdbe00f8b17bc028e,8,graylog2-server,not runnable,build failed,200
+kiwiproject/dropwizard-service-utilities,97e4d771e491a3a2d016b8939d1b49799d846ef3,11,.,installed,,104
+finos/symphony-wdk,720c786ce0224f74bc29df2d5e6c5034045540eb,,.,not runnable,Gradle build,0
+julianghionoiu/dpnt-coverage,de99d2bd334c8e7fc3752443e5b7a244c1aceb19,,.,not runnable,Gradle build,0
+commercetools/commercetools-project-sync,01425bf3b25d43070594024b5e1fb204b65a9f9b,,.,not runnable,Gradle build,0
+apache/shardingsphere-elasticjob,b022898ef1b8c984e17efb2a422ee45f6b13e46e,8,elastic-job-lite-core,installed,,71
+pantsbuild/intellij-pants-plugin,335251c07ca808374e10224bcd3d97091c807214,,.,not runnable,no Maven or Gradle build,0
+reactivex/rxjava,4b58a872a2f6e87a7b081837384c7ab7b06861d9,,.,not runnable,Gradle build,0
+reactivex/rxjava,66700809a57881e7b9b06c98bf8b5e4de1eac964,,.,not runnable,Gradle build,0
+reactivex/rxjava,8ec030fc052e20b62da80bc6edf6d084c03094d8,,.,not runnable,Gradle build,0
+corfudb/corfudb,5f67e19a482e3e86ca9f02f528514942184c5fcb,8,test,installed,,1032
+apache/samza,a8c3b3969b8aff2db69b52b95324db5fe0f03271,,.,not runnable,Gradle build,0
+apache/commons-lang,df9a61e6b6a1878919f61907fc4c952101298305,8,.,installed,,82
+mockito/mockito,046f571db929a31b97eb46404a235fd1cc002393,,.,not runnable,Gradle build,0
+apple/servicetalk,4beae18a97b189fc73c166a23c2606099916885b,,.,not runnable,Gradle build,0
+apple/servicetalk,7ba9af691be1417dbce1bcea23355f83f55434dc,,.,not runnable,Gradle build,0
+apress/learn-microservices-w-spring-boot,ed3e9bb716e094c6589e9c1fcec095ae752101a2,,microservices-v2-master/social-multiplication,not runnable,no Maven or Gradle build,0
+apache/lucene,5207aae5279757bfd0d40f4995576d2af7d4ea31,,.,not runnable,Gradle build,0
+reactivex/rxnetty,57f8a34709fca5e7a997c58a8143dfb2c85d47cf,,.,not runnable,Gradle build,0
+project-alvarium/alvarium-sdk-java,cd3f382f54e3c2519eb4bfd40443e6a6132b1724,11,.,installed,,47
+epimorphics/appbase,ab4e24e549cdee755ad5659946c6cc43c59a677e,8,.,not runnable,build failed,17
+linkedin/rest.li,9255965b6671d28804418485f7317cb61ff68ec6,,.,not runnable,Gradle build,0
+census-instrumentation/opencensus-java,93d16fc94bbbf56303cfbe02509c278d70853181,,.,not runnable,Gradle build,0
+pholser/junit-quickcheck,398eea9e6c618d52d4c4d4d499f3bfb352b7c87f,8,core,installed,,57
+kong/unirest-java,08100b1efec7e662599cea34355d90eb78b1b8eb,8,unirest,installed,,79
+vert-x3/vertx-mongo-client,3e3f8780b0e6da23e5b2c65f8a6fca64de8790c1,11,.,not runnable,build failed,9
+crate/crate,b7f72d344e3bba820c602a6b4640cf88013f0941,,.,not runnable,Gradle build,0
+ktuukkan/marine-api,af0003847db9ba822f67d4f1dceb8de3fe63250a,8,.,installed,,55
+fabiomaffioletti/jsondoc,15b433ed719763fb2eb69e691383202244e8f10c,8,jsondoc-core,installed,,45
+tbsalling/aismessages,7b0c4c708b6bb9a6da3d5737bcad1857ade8a931,8,.,installed,,40
+open-telemetry/opentelemetry-java-instrumentation,0b743ceb807092cf2b6895debe937ea984fae06c,,.,not runnable,Gradle build,0
+openhft/chronicle-core,6cf1b47514e1dca48be0f9f26439c34225bdbfd2,8,.,not runnable,build failed,18
+line/armeria,0fb9152dc50bff9fa90505db96f5da55b04ea034,,.,not runnable,Gradle build,0
+soot-oss/soot,23758df0ce8327bb414d982aeb325a4f5e83ccf8,8,.,not runnable,build failed,17
+networknt/json-schema-validator,0c2a8558f26c890337c56540f1d128b5b47606f8,8,.,installed,,60
+pushtorefresh/storio,6af1d42db82ede54731966f21853680126101475,,.,not runnable,Gradle build,0
+pushtorefresh/storio,beb73523ae609a391b3b682ae682ef4cf0ea6652,,.,not runnable,Gradle build,0
+square/okhttp,2152a30db5e9ba75391e12c80b3e2dd9f9216ceb,,.,not runnable,Gradle build,0
+square/okhttp,8c3709689650eec64ecab12a9a6e9a667fc82062,8,okhttp-tests,not runnable,build failed,6
+tencent/firestorm,f1f856e4cc4307b106730ee0029a66655a9dadef,8,integration-test/common,not runnable,build failed,28
+cdancy/jenkins-rest,9d0739494e52643bf3e7872280ea97aff7bda0e6,,.,not runnable,Gradle build,0
+spring-projects/spring-data-couchbase,db2eb1a37cc5c872eaaf693409a667d7a9741c11,11,.,not runnable,build failed,8
+openlcb/openlcb_java,a462be2ff26c3db4388e37fe3bf66b4a80e393b0,8,.,installed,,45
+jaegertracing/jaeger-client-java,37bd37f93c3653eb9a50837226a93cecfb06d781,,.,not runnable,Gradle build,0
+j256/ormlite-core,d78ff6518298c06567028414e00479c4e3082d3b,8,.,installed,,58
+dropwizard/dropwizard,07dfaed697427e208d65049f80a5d1949833b7cd,8,dropwizard-logging,not runnable,build failed,26
+apache/hbase,5b64de45edf85abdc32ed98cf4396dea43283377,8,hbase-server,installed,,195
+apache/camel,1b374423fb9371075184d5ab2d9c3b15015b2334,8,components/camel-ftp,not runnable,build failed,132
+prestodb/presto,fad90acddf3ac84d49e42d56141b96d93a4f3efb,8,presto-memory,not runnable,build failed,18
+apache/kylin,f15a4b54450c5b7d2d12e79ffdaaa54534430d61,8,stream-coordinator,not runnable,build failed,115
+eclipse/xtext-eclipse,3b85651a2d93ac94748ebab60eb2cd5d79a21c7a,8,org.eclipse.xtext.ui.tests,not runnable,build failed,11
+cdapio/cdap,7ea388eac35e75237d42840cdc1f3233b05b7be6,8,cdap-unit-test,not runnable,build failed,119
+apache/pulsar,4cea22b5c73af66915d1deb480311ba94eebc637,8,pulsar-discovery-service,installed,,140
+camunda-cloud/zeebe,a0ea830339fd6c31c9fcdadaebc5525187c722b3,11,dist,not runnable,build failed,43
+apache/dubbo,737f7a7ea67832d7f17517326fb2491d0a086dd7,8,dubbo-rpc/dubbo-rpc-dubbo,not runnable,build failed,67
+apache/ignite,5fa5c5483d7dda59cc7806cd647f00bbdb66b216,,,not attempted,"large project, its Kaggle session reached the 11-hour limit first",
+neo4j/neo4j,bfaea9cd21515129b627bbdc6b0b886f826854d6,,,not attempted,"large project, its Kaggle session reached the 11-hour limit first",
+dropwizard/dropwizard,e363c0b5702785f1c2d6e2ba9b3df74cb26421d2,8,dropwizard-configuration,installed,,39
+wildfly/wildfly,b19048b72669fc0e96665b1b125dc1fda21f5993,8,naming,not runnable,build failed,39
+apache/camel,8a1f7dd251526249cd885975a07664038a81037f,8,components/camel-kafka,not runnable,build failed,123
+apache/druid,7a2a4bc6de718945772a9d7ec7ccf866290ddaf0,8,extensions-core/kafka-extraction-namespace,installed,,76
+apache/helix,99adc5fbfd6f887229fb70e60b31c03f189b7704,8,helix-rest,installed,,142
+cdapio/cdap,e94a059d194a3f918125a2e1c2b37ab200b5be68,8,cdap-app-fabric,not runnable,build failed,44
+apache/pulsar,6aef83f3b77c343b9ea3edc1c07dbaf6bac9bd59,8,pulsar-metadata,installed,,158
+camunda-cloud/zeebe,be8c60578d2e58e07db13ef970384fcfe8976e3a,11,atomix/cluster,not runnable,build failed,43
+togglz/togglz,7489fdc16bc5f583c59f472d5a1a603b76a34ff2,8,zookeeper,not runnable,build failed,12
+apache/hadoop,022fe5f5b226f1e9e03bfe8421975f6e90973903,11,hadoop-common-project/hadoop-common,installed,,298
+apache/maven-dependency-plugin,35de6618d8cb71bffdd161f6edb196165bf6aead,11,.,installed,,44
+apache/hudi,f57e28fe396951ce6e4690373b6e75035362409f,8,hudi-utilities,installed,,319
+eclipse/jetty.project,4793092f9d680c65905a11a494e9f2437895b382,11,jetty-start,installed,,67
+apache/ozone,8088cf8757cf9437400302376766253c97e3beb1,11,hadoop-ozone/integration-test,not runnable,build failed,115
+apache/druid,acbeae23b828db0856fcb360a31f163f89746335,8,processing,not runnable,build failed,32
+cdapio/cdap,429fe9b972a02c15da9060f40905cac06984e9a5,8,cdap-app-fabric,not runnable,build failed,155
+apache/pinot,57a1f3fe9674c57f29c470e3613d68a294fd7604,8,pinot-segment-local,not runnable,build failed,42
+camunda-cloud/zeebe,df9710cc95436a9b512ca751114a1e5fbdc7c685,11,atomix/cluster,not runnable,build failed,38
+apache/pulsar,8415e28169fbc7d8a8127a69cbfbc7995533da80,8,managed-ledger,installed,,208

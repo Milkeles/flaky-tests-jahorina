@@ -1,0 +1,7 @@
+shard: 0/3
+maven: Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+java: ['java-1.21.0-openjdk-amd64', 'java-21-openjdk-amd64', '.java-1.21.0-openjdk-amd64.jinfo', 'java-1.11.0-openjdk-amd64', '.java-1.17.0-openjdk-amd64.jinfo', 'java-8-openjdk-amd64', 'java-1.8.0-openjdk-amd64', '.java-1.8.0-openjdk-amd64.jinfo', 'java-1.17.0-openjdk-amd64', '.java-1.11.0-openjdk-amd64.jinfo', 'java-11-openjdk-amd64', 'java-17-openjdk-amd64']
+network cut by unshare -n: False
+cpus: 4
+memory: Mem:              31           1          24           0           5          30
+disk /tmp: overlay         8.0T  5.6T  2.5T  70% /

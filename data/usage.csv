@@ -1,0 +1,601 @@
+id,provider,model,strategy,turns,cached,cache write,reasoning,cost,input,output,seconds,answer,measured_at
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.007934,15454,13,9.7,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:31
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,11.0,0.007834,15339,26,9.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:31
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.012516,17745,13,11.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:32
+java-flakebench-ozone-TestEndpoints-testGetClusterState,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,55.0,0.016734,19564,71,14.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:35
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.007942,15458,13,9.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:40
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.007634,15304,13,11.3,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:44
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,37.0,0.004835600000000001,15777,52,12.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:47
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,177.0,0.009616,15395,193,17.5,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:48
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,17.0,0.0085616,17740,32,9.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:49
+py-tables-freezegun-stable-module-test_invalid_type,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.008448,15711,13,9.7,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:53
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,20.0,0.00921,15982,35,11.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:58
+java-flakebench-soot-ModuleUtilTest-ownPackage,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,50.0,0.01045,16452,65,11.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:00
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,52.0,0.0057356,16152,67,12.5,"FLAKY: yes
+CAUSE: network",2026-12-11T00:38:02
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,gpt,gpt-6.1-sol,zero-shot,1,0.0,0.0,61.0,0.032924,16082,76,11.0,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:05
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.015132,19053,13,9.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:08
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,0.0,0.0038236000000000003,15456,15,9.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:11
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.01053,16752,13,11.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:16
+py-tables-pymq-IpcRpcTest-test_remote_decorator,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,71.0,0.004679600000000001,15529,86,11.7,"FLAKY: yes
+CAUSE: other",2026-12-11T00:38:19
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,230.0,0.0096256,17197,247,21.4,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:21
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,65.0,0.005437600000000001,15933,81,13.5,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:25
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,52.0,0.0105516,18550,69,13.6,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:30
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,23.0,0.0049196000000000005,15889,38,11.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:32
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,78.0,0.0100616,18180,94,12.5,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:37
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,229.0,0.0100356,17412,245,21.4,"FLAKY: yes
+CAUSE: unordered collection",2026-12-11T00:38:41
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,0.0,0.0070496000000000005,17079,13,9.2,"FLAKY: yes
+CAUSE: time",2026-12-11T00:38:41
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,26.0,0.010086,16385,42,11.8,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:41
+py-idoft-nod-django-beam-module-test_detail,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.008084,15529,13,8.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:46
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,0.0,0.008854,15909,14,9.1,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:50
+py-idoft-od-brit-lithoxyl-module-test_acc_random,gpt,gpt-6.1-sol,zero-shot,1,12160.0,0.0,35.0,0.010668,16636,50,11.0,"FLAKY: yes
+CAUSE: randomness",2026-12-11T00:38:52
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,gpt,gpt-6.1-sol,zero-shot,1,14336.0,0.0,104.0,0.0050296,15534,120,12.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:54
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,gpt,gpt-6.1-sol,sequence,3,42880.0,0.0,0.0,0.03639,55741,638,33.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:39:25
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,gpt,gpt-6.1-sol,sequence,3,45056.0,0.0,0.0,0.0337716,55639,810,44.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:39:31
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,gpt,gpt-6.1-sol,sequence,3,57216.0,0.0,0.0,0.047325599999999995,72473,1109,43.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:39:34
+java-flakebench-ozone-TestEndpoints-testGetClusterState,gpt,gpt-6.1-sol,sequence,3,61568.0,0.0,30.0,0.0561528,78521,1609,57.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:39:51
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,gpt,gpt-6.1-sol,sequence,3,54272.0,0.0,0.0,0.0336212,64949,684,34.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:39:59
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,gpt,gpt-6.1-sol,sequence,3,53120.0,0.0,0.0,0.033236,64287,559,29.0,"FLAKY: no
+CAUSE: none",2026-12-11T00:40:03
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,gpt,gpt-6.1-sol,sequence,3,41728.0,0.0,19.0,0.0619308,65257,1070,40.7,"FLAKY: yes
+CAUSE: other",2026-12-11T00:40:12
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,gpt,gpt-6.1-sol,sequence,3,51840.0,0.0,0.0,0.04362,66293,953,38.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:40:30
+py-tables-freezegun-stable-module-test_invalid_type,gpt,gpt-6.1-sol,sequence,3,44032.0,0.0,0.0,0.0537292,65555,628,31.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:40:35
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,gpt,gpt-6.1-sol,sequence,3,59648.0,0.0,0.0,0.0436428,72592,1179,45.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:40:44
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,gpt,gpt-6.1-sol,sequence,3,52224.0,0.0,24.0,0.046472400000000004,67229,1124,41.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:40:53
+java-flakebench-soot-ModuleUtilTest-ownPackage,gpt,gpt-6.1-sol,sequence,3,56832.0,0.0,0.0,0.040211199999999996,68536,1112,49.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:41:19
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,gpt,gpt-6.1-sol,sequence,3,56192.0,0.0,0.0,0.0398192,67607,1137,46.3,"FLAKY: yes
+CAUSE: network",2026-12-11T00:41:21
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,gpt,gpt-6.1-sol,sequence,3,55808.0,0.0,20.0,0.0374748,67100,931,41.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:41:26
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,gpt,gpt-6.1-sol,sequence,3,61824.0,0.0,0.0,0.0437924,76059,914,36.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:41:30
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,gpt,gpt-6.1-sol,sequence,3,54528.0,0.0,0.0,0.0357308,65197,894,37.2,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:41:58
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,gpt,gpt-6.1-sol,sequence,3,57088.0,0.0,0.0,0.038302800000000005,69020,873,36.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:42:02
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,gpt,gpt-6.1-sol,sequence,3,58624.0,0.0,0.0,0.0439024,71034,1322,50.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:42:10
+py-tables-pymq-IpcRpcTest-test_remote_decorator,gpt,gpt-6.1-sol,sequence,3,54784.0,0.0,0.0,0.0368684,65574,981,40.0,"FLAKY: yes
+CAUSE: other",2026-12-11T00:42:10
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,gpt,gpt-6.1-sol,sequence,3,55552.0,0.0,9.0,0.037407199999999995,66623,971,38.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:42:48
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,gpt,gpt-6.1-sol,sequence,3,55808.0,0.0,0.0,0.040232800000000006,67039,1219,51.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:42:49
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,gpt,gpt-6.1-sol,sequence,3,55040.0,0.0,0.0,0.060448,75382,1426,51.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:42:54
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,gpt,gpt-6.1-sol,sequence,3,59008.0,0.0,0.0,0.043498800000000004,71617,1238,47.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:42:57
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,gpt,gpt-6.1-sol,sequence,3,55808.0,0.0,0.0,0.0448648,70285,1033,41.8,"FLAKY: yes
+CAUSE: time",2026-12-11T00:43:36
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,gpt,gpt-6.1-sol,sequence,3,60672.0,0.0,17.0,0.046503199999999995,74000,1378,51.2,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:43:39
+py-idoft-nod-django-beam-module-test_detail,gpt,gpt-6.1-sol,sequence,3,54912.0,0.0,0.0,0.037491199999999995,65632,1056,42.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:43:39
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,gpt,gpt-6.1-sol,sequence,3,55168.0,0.0,0.0,0.048710800000000005,68935,1566,57.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:43:46
+py-idoft-od-brit-lithoxyl-module-test_acc_random,gpt,gpt-6.1-sol,sequence,3,55424.0,0.0,0.0,0.0457104,69373,1227,42.1,"FLAKY: yes
+CAUSE: randomness",2026-12-11T00:44:18
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,gpt,gpt-6.1-sol,sequence,3,54912.0,0.0,0.0,0.0381172,65685,1108,42.3,"FLAKY: yes
+CAUSE: concurrency",2026-12-11T00:44:21
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,gpt,gpt-6.1-sol,sequence,3,55936.0,0.0,0.0,0.0398476,66993,1214,43.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:44:23
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,claude,claude-haiku-5-5,zero-shot,1,3141.0,1814.0,87.0,0.00044641000000000006,4957,104,8.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:29
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,claude,claude-haiku-5-5,zero-shot,1,3141.0,1673.0,206.0,0.00047771,4816,223,9.7,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:31
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,claude,claude-haiku-5-5,zero-shot,1,3141.0,5613.0,217.0,0.00127121,8756,234,11.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:32
+java-flakebench-ozone-TestEndpoints-testGetClusterState,claude,claude-haiku-5-5,zero-shot,1,3141.0,9775.0,586.0,0.00228961,12918,606,11.8,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:33
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,claude,claude-haiku-5-5,zero-shot,1,3141.0,1815.0,65.0,0.00043561,4958,82,6.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:36
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,claude,claude-haiku-5-5,zero-shot,1,3141.0,1570.0,83.0,0.00039561,4713,100,7.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:40
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,claude,claude-haiku-5-5,zero-shot,1,3141.0,2548.0,232.0,0.00066571,5691,249,8.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:42
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,claude,claude-haiku-5-5,zero-shot,1,3141.0,5722.0,255.0,0.0013120100000000002,8865,272,6.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:42
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,claude,claude-haiku-5-5,zero-shot,1,3141.0,1742.0,813.0,0.0007965100000000001,4885,833,12.1,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:43
+py-tables-freezegun-stable-module-test_invalid_type,claude,claude-haiku-5-5,zero-shot,1,3141.0,2272.0,92.0,0.00054051,5415,109,5.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:46
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,claude,claude-haiku-5-5,zero-shot,1,3141.0,2914.0,184.0,0.00071491,6057,201,7.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:49
+java-flakebench-soot-ModuleUtilTest-ownPackage,claude,claude-haiku-5-5,zero-shot,1,3141.0,3350.0,601.0,0.00101061,6493,618,8.5,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:51
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,claude,claude-haiku-5-5,zero-shot,1,3141.0,2903.0,168.0,0.00070471,6046,185,6.7,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:53
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,claude,claude-haiku-5-5,zero-shot,1,3141.0,3236.0,1086.0,0.00123181,6379,1106,11.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:54
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,claude,claude-haiku-5-5,zero-shot,1,3141.0,7758.0,159.0,0.0016712100000000002,10901,176,6.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:56
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,claude,claude-haiku-5-5,zero-shot,1,3141.0,5002.0,318.0,0.00119951,8145,335,6.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:58
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,claude,claude-haiku-5-5,zero-shot,1,3141.0,4319.0,143.0,0.0009754100000000001,7462,160,6.3,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:00
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,claude,claude-haiku-5-5,zero-shot,1,3141.0,1783.0,704.0,0.00075121,4926,726,8.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:01
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,claude,claude-haiku-5-5,zero-shot,1,3141.0,2740.0,0.0,0.00058961,5883,20,5.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:03
+py-tables-pymq-IpcRpcTest-test_remote_decorator,claude,claude-haiku-5-5,zero-shot,1,3141.0,1722.0,721.0,0.00074651,4865,741,9.1,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:05
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,claude,claude-haiku-5-5,zero-shot,1,3141.0,6592.0,915.0,0.00181851,9735,937,10.8,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:11
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,claude,claude-haiku-5-5,zero-shot,1,3141.0,2512.0,217.0,0.0006510099999999999,5655,234,8.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:12
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,claude,claude-haiku-5-5,zero-shot,1,3141.0,5758.0,536.0,0.00146221,8901,558,11.2,"FLAKY: yes
+CAUSE: unordered collection",2026-12-11T00:38:12
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,claude,claude-haiku-5-5,zero-shot,1,3141.0,7199.0,742.0,0.00185241,10342,762,10.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:16
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,claude,claude-haiku-5-5,zero-shot,1,3141.0,3764.0,538.0,0.00106341,6907,558,9.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:20
+py-idoft-nod-django-beam-module-test_detail,claude,claude-haiku-5-5,zero-shot,1,3141.0,1910.0,218.0,0.00053111,5053,235,9.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:22
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,claude,claude-haiku-5-5,zero-shot,1,3141.0,4387.0,503.0,0.0011695100000000001,7530,521,10.4,"FLAKY: yes
+CAUSE: time",2026-12-11T00:38:22
+py-idoft-od-brit-lithoxyl-module-test_acc_random,claude,claude-haiku-5-5,zero-shot,1,3141.0,3240.0,875.0,0.00112711,6383,895,13.5,"FLAKY: yes
+CAUSE: randomness",2026-12-11T00:38:29
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,claude,claude-haiku-5-5,zero-shot,1,3141.0,2493.0,72.0,0.00057621,5636,92,8.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:30
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,claude,claude-haiku-5-5,zero-shot,1,3141.0,1909.0,928.0,0.00088741,5052,948,12.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:32
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,claude,claude-haiku-5-5,sequence,3,14829.0,3626.0,1410.0,0.00234359,18461,2939,25.9,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:21
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,claude,claude-haiku-5-5,sequence,3,14940.0,4876.0,1952.0,0.0032377000000000005,19822,4225,32.7,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:28
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,claude,claude-haiku-5-5,sequence,3,29069.0,7783.0,4538.0,0.00549289,36858,7290,47.9,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:43
+java-flakebench-ozone-TestEndpoints-testGetClusterState,claude,claude-haiku-5-5,sequence,3,41350.0,8666.0,3619.0,0.0061878,50022,8081,50.8,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:10:46
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,claude,claude-haiku-5-5,sequence,3,14088.0,5535.0,1218.0,0.00302748,19629,3558,26.4,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:48
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,claude,claude-haiku-5-5,sequence,3,15781.0,6001.0,2865.0,0.004017110000000001,21788,5317,34.7,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:11:03
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,claude,claude-haiku-5-5,sequence,3,14182.0,3099.0,877.0,0.00196822,17287,2412,22.4,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:05
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,claude,claude-haiku-5-5,sequence,3,17678.0,5252.0,2014.0,0.00355778,22936,4660,30.4,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:16
+py-tables-freezegun-stable-module-test_invalid_type,claude,claude-haiku-5-5,sequence,3,16428.0,4450.0,1991.0,0.00295588,20884,3802,27.0,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:30
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,claude,claude-haiku-5-5,sequence,3,31483.0,9032.0,5836.0,0.00639283,40521,8542,47.8,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:35
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,claude,claude-haiku-5-5,sequence,3,19456.0,5362.0,2254.0,0.00363656,24824,4738,30.1,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:36
+java-flakebench-soot-ModuleUtilTest-ownPackage,claude,claude-haiku-5-5,sequence,3,20976.0,5499.0,2715.0,0.0038021599999999997,26481,4984,33.0,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:49
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,claude,claude-haiku-5-5,sequence,3,26344.0,11626.0,1854.0,0.00444224,37976,3706,25.7,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:01
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,claude,claude-haiku-5-5,sequence,3,19238.0,4893.0,1816.0,0.00327708,24137,4211,28.4,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:12:04
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,claude,claude-haiku-5-5,sequence,3,20664.0,6850.0,3158.0,0.00474824,27520,6342,38.8,"FLAKY: yes
+CAUSE: other",2026-12-11T01:12:08
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,claude,claude-haiku-5-5,sequence,3,26628.0,6032.0,2639.0,0.00419878,32666,5451,35.3,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:25
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,claude,claude-haiku-5-5,sequence,3,15128.0,4804.0,1874.0,0.00317368,19938,4122,26.6,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:12:28
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,claude,claude-haiku-5-5,sequence,3,19700.0,9218.0,2153.0,0.0043387,28924,4595,28.6,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:32
+py-tables-pymq-IpcRpcTest-test_remote_decorator,claude,claude-haiku-5-5,sequence,3,15945.0,5561.0,2318.0,0.0038752499999999994,21512,5206,34.0,"FLAKY: yes
+CAUSE: other",2026-12-11T01:12:42
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,claude,claude-haiku-5-5,sequence,3,16416.0,8244.0,2539.0,0.0045020600000000004,24666,5377,34.5,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:12:59
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,claude,claude-haiku-5-5,sequence,3,27661.0,5759.0,2147.0,0.00396501,33426,5072,32.6,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:05
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,claude,claude-haiku-5-5,sequence,3,32001.0,7789.0,4108.0,0.00557241,39796,7388,43.1,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:13:11
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,claude,claude-haiku-5-5,sequence,3,18252.0,5310.0,2299.0,0.0035566199999999995,23568,4623,30.7,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:13
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,claude,claude-haiku-5-5,sequence,3,32879.0,6746.0,2636.0,0.00479109,39631,6225,37.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:36
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,claude,claude-haiku-5-5,sequence,3,21212.0,6005.0,2209.0,0.00407422,27223,5321,34.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:40
+py-idoft-nod-django-beam-module-test_detail,claude,claude-haiku-5-5,sequence,3,15567.0,4979.0,1846.0,0.0033565700000000006,20552,4409,30.5,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:44
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,claude,claude-haiku-5-5,sequence,3,24240.0,5828.0,2455.0,0.0039806,30074,5144,32.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:44
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,claude,claude-haiku-5-5,sequence,3,15353.0,5728.0,1742.0,0.00382173,21087,5044,33.1,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:14:13
+py-idoft-od-brit-lithoxyl-module-test_acc_random,claude,claude-haiku-5-5,sequence,3,22528.0,7256.0,3827.0,0.0051050800000000006,29790,6856,40.4,"FLAKY: yes
+CAUSE: other",2026-12-11T01:14:17
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,claude,claude-haiku-5-5,sequence,3,18630.0,7217.0,3286.0,0.0048968,25853,6533,39.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:14:23
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,claude,claude-sonnet-5-5,zero-shot,1,649.0,3341.0,0.0,0.0136029,3992,17,8.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:29
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1793.0,0.0,0.0075798,4133,17,9.0,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:30
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,claude,claude-sonnet-5-5,zero-shot,1,2338.0,5592.0,64.0,0.0234158,7932,81,10.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:32
+java-flakebench-ozone-TestEndpoints-testGetClusterState,claude,claude-sonnet-5-5,zero-shot,1,2338.0,9754.0,227.0,0.041723800000000005,12094,247,11.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:33
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1794.0,84.0,0.0084238,4134,101,7.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:37
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1721.0,336.0,0.0106818,4061,356,10.2,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:40
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1549.0,0.0,0.0066038,3889,17,8.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:41
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,claude,claude-sonnet-5-5,zero-shot,1,2338.0,2527.0,370.0,0.0142158,4867,387,10.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:43
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,claude,claude-sonnet-5-5,zero-shot,1,2338.0,5701.0,231.0,0.0255218,8041,248,9.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:46
+py-tables-freezegun-stable-module-test_invalid_type,claude,claude-sonnet-5-5,zero-shot,1,2338.0,2251.0,0.0,0.0094118,4591,17,6.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:46
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,claude,claude-sonnet-5-5,zero-shot,1,2338.0,2893.0,414.0,0.0161198,5233,431,7.7,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:48
+java-flakebench-soot-ModuleUtilTest-ownPackage,claude,claude-sonnet-5-5,zero-shot,1,2338.0,3509.0,414.0,0.0185838,5849,431,8.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:52
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,claude,claude-sonnet-5-5,zero-shot,1,2338.0,7737.0,0.0,0.0313558,10077,17,5.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:54
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,claude,claude-sonnet-5-5,zero-shot,1,2338.0,3062.0,265.0,0.015305800000000001,5402,282,8.6,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:55
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,claude,claude-sonnet-5-5,zero-shot,1,2338.0,3215.0,408.0,0.0173578,5555,426,9.3,"FLAKY: yes
+CAUSE: other",2026-12-11T00:37:55
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,claude,claude-sonnet-5-5,zero-shot,1,2338.0,4981.0,257.0,0.0229518,7321,279,7.9,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:00
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,claude,claude-sonnet-5-5,zero-shot,1,2338.0,4478.0,0.0,0.0183198,6818,17,5.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:00
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1762.0,195.0,0.0094558,4102,217,6.8,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:01
+py-tables-pymq-IpcRpcTest-test_remote_decorator,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1701.0,366.0,0.0109018,4041,386,8.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:04
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,claude,claude-sonnet-5-5,zero-shot,1,2338.0,2539.0,0.0,0.0105938,4879,20,7.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:07
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,claude,claude-sonnet-5-5,zero-shot,1,2338.0,6571.0,258.0,0.0293218,8911,280,9.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:10
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,claude,claude-sonnet-5-5,zero-shot,1,2338.0,5737.0,520.0,0.0285558,8077,537,10.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:12
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,claude,claude-sonnet-5-5,zero-shot,1,2338.0,2491.0,138.0,0.0117518,4831,155,9.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:13
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,claude,claude-sonnet-5-5,zero-shot,1,2338.0,7358.0,495.0,0.0348198,9698,515,10.4,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:18
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,claude,claude-sonnet-5-5,zero-shot,1,2338.0,3563.0,222.0,0.016909800000000003,5903,242,8.1,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:18
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,claude,claude-sonnet-5-5,zero-shot,1,2338.0,4366.0,0.0,0.0178818,6706,18,9.0,"FLAKY: yes
+CAUSE: time",2026-12-11T00:38:21
+py-idoft-nod-django-beam-module-test_detail,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1709.0,180.0,0.009043800000000001,4049,197,9.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:23
+py-idoft-od-brit-lithoxyl-module-test_acc_random,claude,claude-sonnet-5-5,zero-shot,1,2338.0,3399.0,263.0,0.0166638,5739,283,9.2,"FLAKY: yes
+CAUSE: randomness",2026-12-11T00:38:27
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,claude,claude-sonnet-5-5,zero-shot,1,2338.0,1888.0,163.0,0.0096198,4228,183,11.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:29
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,claude,claude-sonnet-5-5,zero-shot,1,2338.0,2472.0,0.0,0.0103258,4812,20,8.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:30
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,claude,claude-sonnet-5-5,sequence,3,11355.0,2594.0,0.0,0.027841499999999998,13959,1631,25.2,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:20
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,claude,claude-sonnet-5-5,sequence,3,11076.0,2992.0,0.0,0.0333856,14078,2029,26.1,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:21
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,claude,claude-sonnet-5-5,sequence,3,23337.0,3537.0,0.0,0.0422417,26884,2574,30.6,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:26
+java-flakebench-ozone-TestEndpoints-testGetClusterState,claude,claude-sonnet-5-5,sequence,3,36143.0,4602.0,0.0,0.0584623,40755,3642,39.4,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:10:35
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,claude,claude-sonnet-5-5,sequence,3,11525.0,2807.0,0.0,0.0308405,14342,1844,22.0,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:42
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,claude,claude-sonnet-5-5,sequence,3,10493.0,2338.0,0.0,0.0241713,12841,1375,19.3,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:45
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,claude,claude-sonnet-5-5,sequence,3,11398.0,3356.0,0.0,0.0385438,14764,2396,27.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:10:49
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,claude,claude-sonnet-5-5,sequence,3,13855.0,3225.0,0.0,0.0369255,17090,2262,25.8,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:00
+py-tables-freezegun-stable-module-test_invalid_type,claude,claude-sonnet-5-5,sequence,3,12720.0,2733.0,0.0,0.029924,15463,1770,23.2,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:08
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,claude,claude-sonnet-5-5,sequence,3,23552.0,3886.0,697.0,0.047129199999999996,27448,2921,29.0,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:11
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,claude,claude-sonnet-5-5,sequence,3,16593.0,4827.0,1603.0,0.0628673,21430,4188,38.2,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:27
+java-flakebench-soot-ModuleUtilTest-ownPackage,claude,claude-sonnet-5-5,sequence,3,17111.0,3462.0,0.0,0.0405691,20583,2499,26.7,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:27
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,claude,claude-sonnet-5-5,sequence,3,15287.0,3124.0,0.0,0.035704700000000006,18421,2166,23.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:11:35
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,claude,claude-sonnet-5-5,sequence,3,16087.0,3772.0,0.0,0.0448367,19869,2812,28.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:11:37
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,claude,claude-sonnet-5-5,sequence,3,29471.0,2828.0,0.0,0.0329291,32309,1865,21.6,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:48
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,claude,claude-sonnet-5-5,sequence,3,21948.0,3539.0,0.0,0.04213080000000001,25497,2576,27.5,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:55
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,claude,claude-sonnet-5-5,sequence,3,19515.0,3089.0,0.0,0.0355875,22614,2126,23.6,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:01
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,claude,claude-sonnet-5-5,sequence,3,11411.0,3297.0,0.0,0.0377391,14718,2339,25.8,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:12:01
+py-tables-pymq-IpcRpcTest-test_remote_decorator,claude,claude-sonnet-5-5,sequence,3,11752.0,3356.0,0.0,0.038589200000000004,15118,2397,25.3,"FLAKY: yes
+CAUSE: concurrency",2026-12-11T01:12:14
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,claude,claude-sonnet-5-5,sequence,3,14609.0,4387.0,0.0,0.053298899999999996,19006,3427,33.7,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:12:28
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,claude,claude-sonnet-5-5,sequence,3,23982.0,4219.0,0.0,0.0519042,28211,3261,30.7,"FLAKY: yes
+CAUSE: unordered collection",2026-12-11T01:12:32
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,claude,claude-sonnet-5-5,sequence,3,20340.0,10334.0,0.0,0.07663,30684,3324,31.3,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:12:32
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,claude,claude-sonnet-5-5,sequence,3,13665.0,3080.0,0.0,0.0348765,16755,2117,24.8,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:39
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,claude,claude-sonnet-5-5,sequence,3,17739.0,4036.0,0.0,0.0486979,21785,3076,30.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:02
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,claude,claude-sonnet-5-5,sequence,3,28789.0,4628.0,0.0,0.0580909,33427,3668,34.4,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:03
+py-idoft-nod-django-beam-module-test_detail,claude,claude-sonnet-5-5,sequence,3,11848.0,3549.0,0.0,0.0412608,15407,2586,28.9,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:07
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,claude,claude-sonnet-5-5,sequence,3,19684.0,5188.0,1589.0,0.0649804,24882,4224,40.0,"FLAKY: yes
+CAUSE: time",2026-12-11T01:13:12
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,claude,claude-sonnet-5-5,sequence,3,10324.0,4748.0,0.0,0.04423439999999999,15082,2419,28.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:31
+py-idoft-od-brit-lithoxyl-module-test_acc_random,claude,claude-sonnet-5-5,sequence,3,16879.0,3710.0,0.0,0.0440479,20599,2750,30.0,"FLAKY: yes
+CAUSE: randomness",2026-12-11T01:13:32
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,claude,claude-sonnet-5-5,sequence,3,13849.0,4051.0,0.0,0.048518900000000004,17910,3091,32.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:40
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,claude,claude-opus-5-5,zero-shot,1,649.0,7353.0,67.0,0.0606418,8004,84,8.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:29
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,claude,claude-opus-5-5,zero-shot,1,2414.0,1789.0,0.0,0.0151428,4205,17,8.4,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:29
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,claude,claude-opus-5-5,zero-shot,1,2414.0,1648.0,0.0,0.0140148,4064,17,9.0,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:30
+java-flakebench-ozone-TestEndpoints-testGetClusterState,claude,claude-opus-5-5,zero-shot,1,2414.0,9750.0,164.0,0.0821708,12166,184,11.2,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:32
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,claude,claude-opus-5-5,zero-shot,1,2414.0,1790.0,48.0,0.016110799999999998,4206,65,7.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:37
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,claude,claude-opus-5-5,zero-shot,1,2414.0,1545.0,0.0,0.013190799999999999,3961,17,7.2,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:37
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,claude,claude-opus-5-5,zero-shot,1,2414.0,1717.0,172.0,0.0180668,4133,192,9.6,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:37:39
+py-tables-freezegun-stable-module-test_invalid_type,claude,claude-opus-5-5,zero-shot,1,2414.0,2247.0,0.0,0.0188068,4663,17,5.3,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:43
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,claude,claude-opus-5-5,zero-shot,1,2414.0,5517.0,215.0,0.0492668,7933,232,7.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:45
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,claude,claude-opus-5-5,zero-shot,1,2414.0,2523.0,365.0,0.0283148,4939,382,13.7,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:46
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,claude,claude-opus-5-5,zero-shot,1,2414.0,2889.0,143.0,0.0268028,5305,160,7.3,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:46
+java-flakebench-soot-ModuleUtilTest-ownPackage,claude,claude-opus-5-5,zero-shot,1,2414.0,3505.0,270.0,0.0342708,5921,287,8.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:51
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,claude,claude-opus-5-5,zero-shot,1,2414.0,7733.0,0.0,0.06269480000000001,10149,17,6.1,"FLAKY: no
+CAUSE: none",2026-12-11T00:37:52
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,claude,claude-opus-5-5,zero-shot,1,2414.0,3211.0,533.0,0.0371988,5627,551,11.3,"FLAKY: yes
+CAUSE: network",2026-12-11T00:37:56
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,claude,claude-opus-5-5,zero-shot,1,2414.0,1758.0,115.0,0.0172948,4174,137,5.6,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:37:58
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,claude,claude-opus-5-5,zero-shot,1,2414.0,5157.0,169.0,0.045566800000000005,7573,191,7.6,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:37:59
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,claude,claude-opus-5-5,zero-shot,1,2414.0,3058.0,874.0,0.0428748,5474,896,13.9,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:00
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,claude,claude-opus-5-5,zero-shot,1,2414.0,4474.0,0.0,0.0366228,6890,17,4.8,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:01
+py-tables-pymq-IpcRpcTest-test_remote_decorator,claude,claude-opus-5-5,zero-shot,1,2414.0,1877.0,242.0,0.020746800000000003,4293,262,7.5,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:06
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,claude,claude-opus-5-5,zero-shot,1,2414.0,2715.0,0.0,0.0226108,5131,20,7.2,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:06
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,claude,claude-opus-5-5,zero-shot,1,2414.0,6567.0,441.0,0.062286799999999996,8983,463,10.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T00:38:11
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,claude,claude-opus-5-5,zero-shot,1,2414.0,2487.0,0.0,0.0207268,4903,17,7.9,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:13
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,claude,claude-opus-5-5,zero-shot,1,2414.0,5733.0,430.0,0.0553948,8149,452,12.4,"FLAKY: yes
+CAUSE: unordered collection",2026-12-11T00:38:14
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,claude,claude-opus-5-5,zero-shot,1,2414.0,7354.0,379.0,0.0673028,9770,399,10.9,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:17
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,claude,claude-opus-5-5,zero-shot,1,2414.0,3739.0,166.0,0.0341228,6155,186,9.0,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:19
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,claude,claude-opus-5-5,zero-shot,1,2414.0,4362.0,0.0,0.0357468,6778,18,7.9,"FLAKY: yes
+CAUSE: time",2026-12-11T00:38:21
+py-idoft-nod-django-beam-module-test_detail,claude,claude-opus-5-5,zero-shot,1,2414.0,1885.0,98.0,0.0178708,4301,115,9.3,"FLAKY: no
+CAUSE: none",2026-12-11T00:38:23
+py-idoft-od-brit-lithoxyl-module-test_acc_random,claude,claude-opus-5-5,zero-shot,1,2414.0,3395.0,276.0,0.0335708,5811,296,9.9,"FLAKY: yes
+CAUSE: randomness",2026-12-11T00:38:27
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,claude,claude-opus-5-5,zero-shot,1,2414.0,1884.0,136.0,0.0187028,4300,157,10.6,"FLAKY: yes
+CAUSE: concurrency",2026-12-11T00:38:30
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,claude,claude-opus-5-5,zero-shot,1,2414.0,2468.0,0.0,0.020634800000000002,4884,20,8.7,"FLAKY: yes
+CAUSE: async wait",2026-12-11T00:38:30
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,claude,claude-opus-5-5,sequence,3,10570.0,4637.0,398.0,0.08749,15217,2412,34.3,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:29
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,claude,claude-opus-5-5,sequence,3,11674.0,5498.0,1510.0,0.1370988,17182,4537,54.2,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:49
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,claude,claude-opus-5-5,sequence,3,25026.0,6105.0,1768.0,0.1632052,31141,5466,61.3,"FLAKY: no
+CAUSE: none",2026-12-11T01:10:56
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,claude,claude-opus-5-5,sequence,3,11209.0,4753.0,598.0,0.0972858,15972,2849,35.9,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:05
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,claude,claude-opus-5-5,sequence,3,11120.0,2482.0,216.0,0.05898,13612,1843,25.5,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:22
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,claude,claude-opus-5-5,sequence,3,12919.0,5291.0,1665.0,0.1417518,18220,4840,52.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:11:42
+java-flakebench-ozone-TestEndpoints-testGetClusterState,claude,claude-opus-5-5,sequence,3,29001.0,19106.0,4335.0,0.3621282,48117,10172,107.0,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:42
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,claude,claude-opus-5-5,sequence,3,15008.0,5095.0,1533.0,0.1400816,20113,4814,52.1,"FLAKY: no
+CAUSE: none",2026-12-11T01:11:58
+py-tables-freezegun-stable-module-test_invalid_type,claude,claude-opus-5-5,sequence,3,13577.0,3225.0,617.0,0.0802754,16812,2586,31.0,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:13
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,claude,claude-opus-5-5,sequence,3,25564.0,5611.0,1463.0,0.1494808,31185,4972,52.5,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:15
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,claude,claude-opus-5-5,sequence,3,17611.0,5904.0,1972.0,0.1560942,23525,5265,54.4,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:37
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,claude,claude-opus-5-5,sequence,3,16457.0,4456.0,1281.0,0.11711940000000001,20923,3907,44.5,"FLAKY: no
+CAUSE: none",2026-12-11T01:12:59
+java-flakebench-soot-ModuleUtilTest-ownPackage,claude,claude-opus-5-5,sequence,3,18954.0,7517.0,2903.0,0.20226680000000002,26481,6915,69.9,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:07
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,claude,claude-opus-5-5,sequence,3,23302.0,10866.0,549.0,0.1520084,34178,3019,35.5,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:12
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,claude,claude-opus-5-5,sequence,3,17384.0,8460.0,3479.0,0.23227680000000003,25854,8054,83.3,"FLAKY: yes
+CAUSE: async wait",2026-12-11T01:13:36
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,claude,claude-opus-5-5,sequence,3,20488.0,4109.0,930.0,0.1064096,24607,3470,39.8,"FLAKY: no
+CAUSE: none",2026-12-11T01:13:52
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,claude,claude-opus-5-5,sequence,3,12286.0,4742.0,1433.0,0.1225932,17038,4108,47.2,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:13:55
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,claude,claude-opus-5-5,sequence,3,25498.0,9211.0,3533.0,0.2551076,34719,8814,88.6,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:14:28
+py-tables-pymq-IpcRpcTest-test_remote_decorator,claude,claude-opus-5-5,sequence,3,12707.0,5379.0,1360.0,0.1469334,18096,5066,56.5,"FLAKY: yes
+CAUSE: test order dependency",2026-12-11T01:14:32
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,claude,claude-opus-5-5,sequence,3,13061.0,6769.0,1190.0,0.1407842,19840,4199,49.4,"FLAKY: no
+CAUSE: none",2026-12-20T14:01:42
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,claude,claude-opus-5-5,sequence,3,20112.0,10763.0,2290.0,0.2081864,30885,5901,63.0,"FLAKY: yes
+CAUSE: unordered collection",2026-12-20T14:01:56
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,claude,claude-opus-5-5,sequence,3,14086.0,10569.0,2680.0,0.24226920000000002,24665,7743,83.7,"FLAKY: yes
+CAUSE: async wait",2026-12-20T14:02:16
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,claude,claude-opus-5-5,sequence,3,23698.0,14661.0,3363.0,0.2848876,38369,8141,88.2,"FLAKY: yes
+CAUSE: test order dependency",2026-12-20T14:02:21
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,claude,claude-opus-5-5,sequence,3,24487.0,15461.0,2666.0,0.2966454,39958,8401,83.9,"FLAKY: yes
+CAUSE: async wait",2026-12-20T14:03:06
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,claude,claude-opus-5-5,sequence,3,15541.0,10813.0,2099.0,0.2289122,26364,6963,74.5,"FLAKY: yes
+CAUSE: async wait",2026-12-20T14:03:10
+py-idoft-nod-django-beam-module-test_detail,claude,claude-opus-5-5,sequence,3,11682.0,6681.0,1655.0,0.1494644,18373,4682,53.3,"FLAKY: no
+CAUSE: none",2026-12-20T14:03:14
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,claude,claude-opus-5-5,sequence,3,18162.0,12145.0,2960.0,0.2556724,30317,7742,81.2,"FLAKY: yes
+CAUSE: time",2026-12-20T14:03:38
+py-idoft-od-brit-lithoxyl-module-test_acc_random,claude,claude-opus-5-5,sequence,3,16602.0,10312.0,2812.0,0.22197640000000002,26924,6806,71.9,"FLAKY: yes
+CAUSE: randomness",2026-12-20T14:04:18
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,claude,claude-opus-5-5,sequence,3,11387.0,8432.0,2537.0,0.2070334,19829,6863,73.7,"FLAKY: yes
+CAUSE: async wait",2026-12-20T14:04:24
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,claude,claude-opus-5-5,sequence,3,13389.0,8979.0,2047.0,0.20254979999999997,22378,6400,70.0,"FLAKY: yes
+CAUSE: async wait",2026-12-20T14:04:24
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,local,qwen3-coder:30b,zero-shot,1,,,,,698,11,23.3,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:13
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,local,qwen3-coder:30b,zero-shot,1,,,,,3113,11,1.8,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:15
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,local,qwen3-coder:30b,zero-shot,1,,,,,846,11,0.9,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:16
+java-flakebench-ozone-TestEndpoints-testGetClusterState,local,qwen3-coder:30b,zero-shot,1,,,,,4925,12,2.7,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:15:19
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,local,qwen3-coder:30b,zero-shot,1,,,,,869,11,1.0,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:20
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,local,qwen3-coder:30b,zero-shot,1,,,,,773,11,0.8,"FLAKY: yes
+CAUSE: time",2026-12-10T23:15:20
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,local,qwen3-coder:30b,zero-shot,1,,,,,680,11,0.7,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:21
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,local,qwen3-coder:30b,zero-shot,1,,,,,1150,11,1.0,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:22
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,local,qwen3-coder:30b,zero-shot,1,,,,,3104,11,1.4,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:24
+py-tables-freezegun-stable-module-test_invalid_type,local,qwen3-coder:30b,zero-shot,1,,,,,1088,11,1.1,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:25
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,local,qwen3-coder:30b,zero-shot,1,,,,,1418,11,1.1,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:26
+java-flakebench-soot-ModuleUtilTest-ownPackage,local,qwen3-coder:30b,zero-shot,1,,,,,1775,13,1.3,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:15:27
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,local,qwen3-coder:30b,zero-shot,1,,,,,1504,12,1.2,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:15:28
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,local,qwen3-coder:30b,zero-shot,1,,,,,1453,13,1.2,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:15:29
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,local,qwen3-coder:30b,zero-shot,1,,,,,4566,11,2.6,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:32
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,local,qwen3-coder:30b,zero-shot,1,,,,,2579,13,1.8,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:15:34
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,local,qwen3-coder:30b,zero-shot,1,,,,,842,13,0.9,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:15:35
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,local,qwen3-coder:30b,zero-shot,1,,,,,2094,11,1.4,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:36
+py-tables-pymq-IpcRpcTest-test_remote_decorator,local,qwen3-coder:30b,zero-shot,1,,,,,892,12,0.9,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:15:37
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,local,qwen3-coder:30b,zero-shot,1,,,,,1306,12,1.1,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:15:38
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,local,qwen3-coder:30b,zero-shot,1,,,,,3904,13,2.3,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:15:41
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,local,qwen3-coder:30b,zero-shot,1,,,,,2749,11,1.8,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:42
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,local,qwen3-coder:30b,zero-shot,1,,,,,1282,13,1.2,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:15:44
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,local,qwen3-coder:30b,zero-shot,1,,,,,3499,11,2.1,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:46
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,local,qwen3-coder:30b,zero-shot,1,,,,,1750,12,1.4,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:15:47
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,local,qwen3-coder:30b,zero-shot,1,,,,,2480,11,1.6,"FLAKY: yes
+CAUSE: time",2026-12-10T23:15:49
+py-idoft-nod-django-beam-module-test_detail,local,qwen3-coder:30b,zero-shot,1,,,,,896,11,1.0,"FLAKY: no
+CAUSE: none",2026-12-10T23:15:50
+py-idoft-od-brit-lithoxyl-module-test_acc_random,local,qwen3-coder:30b,zero-shot,1,,,,,2061,11,1.4,"FLAKY: yes
+CAUSE: randomness",2026-12-10T23:15:51
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,local,qwen3-coder:30b,zero-shot,1,,,,,910,11,0.9,"FLAKY: yes
+CAUSE: concurrency",2026-12-10T23:15:52
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,local,qwen3-coder:30b,zero-shot,1,,,,,1285,12,1.1,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:15:53
+java-flakebench-struts-StrutsSpringJUnit4TestCaseTest-getActionProxy,local,qwen3-coder:30b,sequence,3,,,,,3051,1022,16.6,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:16:10
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_etag_documents_responses,local,qwen3-coder:30b,sequence,3,,,,,11519,1673,34.3,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:16:44
+py-tables-knack-stable-TestHelpArgumentGroupRegistry-test_help_argument_group_registry,local,qwen3-coder:30b,sequence,3,,,,,3923,1211,20.4,"FLAKY: no
+CAUSE: none",2026-12-10T23:17:04
+java-flakebench-ozone-TestEndpoints-testGetClusterState,local,qwen3-coder:30b,sequence,3,,,,,16827,1697,36.1,"FLAKY: no
+CAUSE: none",2026-12-10T23:17:40
+py-tables-webssh-stable-TestUitls-test_is_valid_ip_address,local,qwen3-coder:30b,sequence,3,,,,,4274,1360,23.0,"FLAKY: no
+CAUSE: none",2026-12-10T23:18:03
+java-flakebench-kafka-StartAndStopLatchTest-shouldReturnFalseWhenAwaitingForStartToNeverComplete,local,qwen3-coder:30b,sequence,3,,,,,4042,1441,23.9,"FLAKY: no
+CAUSE: none",2026-12-10T23:18:27
+java-flakebench-undertow-URLUtilsTestCase-testIsAbsoluteUrlRecognizingEmptyOrNullAsRelative,local,qwen3-coder:30b,sequence,3,,,,,3609,1303,21.4,"FLAKY: no
+CAUSE: none",2026-12-10T23:18:49
+java-flakebench-ecchronos-TestRepairManagementRESTImpl-testKeyspaceStatusMultipleEntries,local,qwen3-coder:30b,sequence,3,,,,,4857,1244,21.1,"FLAKY: no
+CAUSE: none",2026-12-10T23:19:10
+py-tables-flask-smorest-stable-TestBlueprint-test_blueprint_route_path_parameter_default,local,qwen3-coder:30b,sequence,3,,,,,11069,1428,29.3,"FLAKY: no
+CAUSE: none",2026-12-10T23:19:39
+py-tables-freezegun-stable-module-test_invalid_type,local,qwen3-coder:30b,sequence,3,,,,,4310,1049,17.8,"FLAKY: no
+CAUSE: none",2026-12-10T23:19:57
+java-flakebench-ignite-IgniteThrottlingUnitTest-tooMuchPagesMarkedDirty,local,qwen3-coder:30b,sequence,3,,,,,5457,1127,19.5,"FLAKY: no
+CAUSE: none",2026-12-10T23:20:16
+java-flakebench-soot-ModuleUtilTest-ownPackage,local,qwen3-coder:30b,sequence,3,,,,,6854,1301,23.1,"FLAKY: no
+CAUSE: none",2026-12-10T23:20:39
+java-flakebench-testcontainers-java-HttpWaitStrategyTest-testWaitUntilReadyWithManyStatusCodes,local,qwen3-coder:30b,sequence,3,,,,,6400,1508,26.3,"FLAKY: yes
+CAUSE: time",2026-12-10T23:21:06
+java-flakebench-samza-TestKafkaSystemAdminJava-testValidateStreamDoesNotExist,local,qwen3-coder:30b,sequence,3,,,,,6032,1436,24.9,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:21:31
+java-flakebench-botbuilder-java-ActivityTest-HasContentIsTrueWhenActivityAttachmentsHaveContent,local,qwen3-coder:30b,sequence,3,,,,,15178,1253,26.5,"FLAKY: no
+CAUSE: none",2026-12-10T23:21:57
+java-flakycat-struts-Jsr168DispatcherTest-testRender_ok,local,qwen3-coder:30b,sequence,3,,,,,10188,1757,33.4,"FLAKY: no
+CAUSE: none",2026-12-10T23:22:31
+py-idoft-od-brit-autodiscover-TestAutoDiscover-test_autodiscover_with_pattern,local,qwen3-coder:30b,sequence,3,,,,,3668,1132,18.9,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:22:49
+java-flakycat-pinot-SegmentGenerationWithTimeColumnTest-testMinAllowedValue,local,qwen3-coder:30b,sequence,3,,,,,7853,1359,24.7,"FLAKY: no
+CAUSE: none",2026-12-10T23:23:14
+py-tables-pymq-IpcRpcTest-test_remote_decorator,local,qwen3-coder:30b,sequence,3,,,,,4538,1454,24.3,"FLAKY: no
+CAUSE: none",2026-12-10T23:23:38
+java-flakycat-camel-FtpReconnectAttemptServerStoppedIT-testFromFileToFtp,local,qwen3-coder:30b,sequence,3,,,,,6379,1841,31.9,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:24:10
+py-idoft-od-vic-OccamTools-module-test_occam_data_progress_bars,local,qwen3-coder:30b,sequence,3,,,,,13237,1330,27.5,"FLAKY: no
+CAUSE: none",2026-12-10T23:24:38
+java-flakycat-ecchronos-TestRepairGroup-testGetPartialRepairTasks,local,qwen3-coder:30b,sequence,3,,,,,10038,1435,27.7,"FLAKY: no
+CAUSE: none",2026-12-10T23:25:06
+java-flakycat-marine-api-AISMessageFactoryTest-testCreateWithTwo,local,qwen3-coder:30b,sequence,3,,,,,5462,1340,22.9,"FLAKY: no
+CAUSE: none",2026-12-10T23:25:28
+java-flakycat-undertow-AnnotatedEndpointTest-testCloseReason,local,qwen3-coder:30b,sequence,3,,,,,12564,1607,32.6,"FLAKY: no
+CAUSE: none",2026-12-10T23:26:01
+java-flakycat-pulsar-ZKSessionTest-testReacquireLocksAfterSessionLost,local,qwen3-coder:30b,sequence,3,,,,,7937,1882,33.6,"FLAKY: yes
+CAUSE: time",2026-12-10T23:26:35
+py-idoft-od-vic-easypy-module-test_wait_log_predicate,local,qwen3-coder:30b,sequence,3,,,,,9373,1562,29.5,"FLAKY: yes
+CAUSE: time",2026-12-10T23:27:04
+py-idoft-nod-django-beam-module-test_detail,local,qwen3-coder:30b,sequence,3,,,,,3459,937,15.7,"FLAKY: yes
+CAUSE: test order dependency",2026-12-10T23:27:20
+py-idoft-od-brit-lithoxyl-module-test_acc_random,local,qwen3-coder:30b,sequence,3,,,,,8559,1708,31.1,"FLAKY: yes
+CAUSE: randomness",2026-12-10T23:27:51
+py-tables-webssh-TestAppBasic-test_app_with_correct_credentials_but_empty_id,local,qwen3-coder:30b,sequence,3,,,,,4199,1324,22.2,"FLAKY: no
+CAUSE: none",2026-12-10T23:28:13
+py-idoft-nio-kitsune-module-test_kitsune_printer_plain,local,qwen3-coder:30b,sequence,3,,,,,5830,1565,26.9,"FLAKY: yes
+CAUSE: async wait",2026-12-10T23:28:40
